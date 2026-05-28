@@ -8,7 +8,7 @@ from typing import Optional
 from analyzer import Analysis, AnalysisError, ListingAnalyzer
 from config import AppConfig, SearchConfig
 from database import Database
-from notifier import EmailNotifier, NotificationError
+from notifier import DiscordNotifier, NotificationError
 from scraper import LoginError, MarketplaceScraper, RawListing
 
 logger = logging.getLogger(__name__)
@@ -23,7 +23,7 @@ class MarketplaceBot:
         self._dry_run = dry_run
         self._db = Database(config.db_path)
         self._analyzer = ListingAnalyzer(config)
-        self._notifier = EmailNotifier(config)
+        self._notifier = DiscordNotifier(config)
 
     def run_once(self) -> None:
         asyncio.run(self._run_once_async())

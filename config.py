@@ -25,11 +25,7 @@ class AppConfig:
     fb_password: str
     anthropic_api_key: str
     anthropic_model: str
-    smtp_host: str
-    smtp_port: int
-    smtp_user: str
-    smtp_password: str
-    alert_email_to: str
+    discord_webhook_url: str
     poll_interval_minutes: int
     session_dir: Path
     db_path: Path
@@ -45,11 +41,7 @@ def load_config(env_path: str = ".env", searches_path: str = "searches.yaml") ->
         fb_password=_require("FB_PASSWORD"),
         anthropic_api_key=_require("ANTHROPIC_API_KEY"),
         anthropic_model=os.getenv("ANTHROPIC_MODEL", "claude-haiku-4-5-20251001"),
-        smtp_host=_require("SMTP_HOST"),
-        smtp_port=int(os.getenv("SMTP_PORT", "587")),
-        smtp_user=_require("SMTP_USER"),
-        smtp_password=_require("SMTP_PASSWORD"),
-        alert_email_to=_require("ALERT_EMAIL_TO"),
+        discord_webhook_url=_require("DISCORD_WEBHOOK_URL"),
         poll_interval_minutes=int(os.getenv("POLL_INTERVAL_MINUTES", "15")),
         session_dir=Path(os.getenv("SESSION_DIR", "./session")),
         db_path=Path(os.getenv("DB_PATH", "./marketplace.db")),
