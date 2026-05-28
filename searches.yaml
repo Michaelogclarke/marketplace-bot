@@ -1,0 +1,35 @@
+searches:
+  - keyword: "road bike"
+    max_price: 500
+    min_price: 20
+    category: "bikes"
+    radius_km: 40
+    enabled: true
+
+  - keyword: "vintage camera"
+    max_price: 200
+    min_price: 10
+    category: "electronics"
+    radius_km: 80
+    enabled: true
+
+  - keyword: "standing desk"
+    max_price: 400
+    min_price: 50
+    category: "furniture"
+    radius_km: 25
+    enabled: true
+
+  - keyword: "guitar"
+    max_price: 300
+    min_price: 30
+    category: "musical_instruments"
+    radius_km: 60
+    enabled: false
+
+  - keyword: "power tools"
+    max_price: 250
+    min_price: 25
+    category: "tools"
+    radius_km: 40
+    enabled: false

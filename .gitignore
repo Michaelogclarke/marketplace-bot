@@ -1,0 +1,15 @@
+.env
+session/*
+!session/.gitkeep
+*.db
+logs/*
+!logs/.gitkeep
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
